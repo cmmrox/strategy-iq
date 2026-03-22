@@ -1,0 +1,71 @@
+# ══════════════════════════════════════════════
+# StrategyIQ — .gitignore
+# ══════════════════════════════════════════════
+
+# ── Secrets & credentials (NEVER commit) ──────
+.env
+.env.local
+.env.production
+.env.development
+*.pem
+*.key
+*.crt
+secrets/
+
+# ── Python backend ─────────────────────────────
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/**/*.pyo
+backend/.pytest_cache/
+backend/*.egg-info/
+backend/dist/
+backend/build/
+backend/.mypy_cache/
+
+# ── Database & cached data ─────────────────────
+backend/data/strategyiq.db
+backend/data/cache/
+backend/data/*.db
+backend/logs/
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Node / Next.js frontend ────────────────────
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+frontend/.vercel/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnpm-debug.log*
+
+# ── AI agent context files (not project code) ──
+AGENTS.md
+CLAUDE.md
+.claude/
+
+# ── OS & editor ────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Logs ──────────────────────────────────────
+*.log
+logs/
+/tmp/
+
+# ── Docker volumes ─────────────────────────────
+data/

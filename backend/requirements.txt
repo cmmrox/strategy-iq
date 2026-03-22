@@ -1,0 +1,32 @@
+# FastAPI + web server
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.17
+pydantic>=2.10.0
+
+# Database
+sqlalchemy>=2.0.0
+aiosqlite>=0.20.0
+
+# AI
+anthropic>=0.40.0
+
+# Backtest engine
+vectorbt>=0.26.0
+
+# Technical analysis (Python 3.9 compatible, using 'ta' library)
+ta>=0.11.0
+
+# Data fetching
+ccxt>=4.4.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.23.0,<2.0.0
+pyarrow>=10.0.0
+
+# Logging
+loguru>=0.7.0
+
+# Utilities
+python-dotenv>=1.0.0

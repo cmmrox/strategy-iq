@@ -69,3 +69,4 @@ logs/
 
 # ── Docker volumes ─────────────────────────────
 data/
+tradingview-pine-script/

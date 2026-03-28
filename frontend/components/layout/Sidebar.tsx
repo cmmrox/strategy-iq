@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 import {
   BarChart3,
+  BrainCircuit,
   History,
   TrendingUp,
   Zap,
@@ -28,6 +29,12 @@ const navItems = [
     label: "History",
     icon: History,
     description: "Past Runs",
+  },
+  {
+    href: "/agent-sim",
+    label: "Agent Sim",
+    icon: BrainCircuit,
+    description: "AI Trading Agent",
   },
 ];
 

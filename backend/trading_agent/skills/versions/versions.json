@@ -1,0 +1,20 @@
+[
+  {
+    "version": 1,
+    "timestamp": "2026-03-25T21:59:17.433545+00:00",
+    "reason": "After losing trade #1 \u2014 SHORT entered at selling climax candle with 2x+ volume spike. Price bounced and hit stop. Identified exhaustion candle pattern to avoid.",
+    "snapshot_file": "SKILL_v001.md"
+  },
+  {
+    "version": 2,
+    "timestamp": "2026-03-25T22:25:08.775942+00:00",
+    "reason": "After Win #1 (LONG $70,785 \u2192 $71,100 via trailing stop, +0.14%): Identified that the trade was a valid multi-candle momentum breakout but the trailing stop was moved too aggressively (to only $314 above entry) when TP was $4,335 away. Need to give more room on wide-target trades. Also refined volume spike rule to distinguish single-candle exhaustion from multi-candle momentum.",
+    "snapshot_file": "SKILL_v002.md"
+  },
+  {
+    "version": 3,
+    "timestamp": "2026-03-25T22:38:50.017567+00:00",
+    "reason": "After Win #2 \u2014 SHORT at $70,594.43 hit TP at $68,252.20 (+2.0%). Identified the Failed Breakout Short pattern: tight consolidation with declining volume, failed push above range, explosive breakdown. Also reinforced patience through consolidation after entry.",
+    "snapshot_file": "SKILL_v003.md"
+  }
+]

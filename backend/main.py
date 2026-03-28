@@ -14,7 +14,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from db.database import create_tables
-from api.routes import agent, backtest, history
+from api.routes import agent, backtest, history, simulation
 from utils.logger import logger
 
 
@@ -64,6 +64,7 @@ async def global_exception_handler(request: Request, exc: Exception):
 app.include_router(agent.router)
 app.include_router(backtest.router)
 app.include_router(history.router)
+app.include_router(simulation.router)
 
 
 # ── Health endpoint ────────────────────────────────────────────────────────────
